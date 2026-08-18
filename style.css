@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+main {
+    padding: 20px;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+header {
+    text-align: center;
+    background-color: lightblue;
+    color: black;
+}
+footer {
+    text-align: center;
+    background-color: lightblue;
+}
+footer button{
+    background-color: blue;
+    border-radius: 5px;
+    padding: 5px;
+}
